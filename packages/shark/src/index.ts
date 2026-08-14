@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 import { version } from '../package.json' with { type: 'json' };
+import { printIntro } from './logo';
 import { build } from './build';
 import sade from 'sade';
-import { printIntro } from './logo';
 
 const cli = sade('shark').version(version);
 
