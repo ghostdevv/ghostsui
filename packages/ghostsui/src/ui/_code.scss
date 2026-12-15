@@ -12,7 +12,7 @@ code:not(pre code) {
 pre,
 code,
 kbd {
-	font-family: 'Comic Mono', monospace;
+	font-family: var(--font-mono);
 }
 
 pre:has(code) {
