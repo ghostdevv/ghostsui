@@ -9,11 +9,11 @@
 	},
 	"devDependencies": {
 		"@ghostsui/svelte": "workspace:^",
-		"@sveltejs/vite-plugin-svelte": "^7.3.0",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"ghostsui": "workspace:^",
-		"svelte": "^5.56.9",
-		"svelte-check": "^4.7.5",
+		"svelte": "^5.61.0",
+		"svelte-check": "^4.8.0",
 		"typescript": "^6.0.3",
-		"vite": "^8.2.1"
+		"vite": "^8.4.3"
 	}
 }

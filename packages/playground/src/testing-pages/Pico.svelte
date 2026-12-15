@@ -144,13 +144,13 @@
 				<option>…</option>
 			</select>
 
-			<label for="file"
-				>File browser
+			<label for="file">
+				File browser
 				<input type="file" id="file" name="file" />
 			</label>
 
-			<label for="range"
-				>Range slider
+			<label for="range">
+				Range slider
 				<input
 					type="range"
 					min="0"
@@ -192,18 +192,18 @@
 				/>
 			</label>
 
-			<label for="date"
-				>Date
+			<label for="date">
+				Date
 				<input type="date" id="date" name="date" />
 			</label>
 
-			<label for="time"
-				>Time
+			<label for="time">
+				Time
 				<input type="time" id="time" name="time" />
 			</label>
 
-			<label for="color"
-				>Color
+			<label for="color">
+				Color
 				<input type="color" id="color" name="color" value="#0eaaaa" />
 			</label>
 
@@ -315,9 +315,9 @@
 			rutrum.
 		</p>
 		<footer>
-			<small
-				>Duis nec elit placerat, suscipit nibh quis, finibus neque.</small
-			>
+			<small>
+				Duis nec elit placerat, suscipit nibh quis, finibus neque.
+			</small>
 		</footer>
 	</article>
 

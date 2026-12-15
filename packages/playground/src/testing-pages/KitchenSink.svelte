@@ -319,9 +319,9 @@ p q r s t u v w x y z | ~ </pre>
 			<div>
 				<p><a href="#!">This is a text link</a>.</p>
 				<p>
-					<strong
-						>Strong is used to indicate strong importance.</strong
-					>
+					<strong>
+						Strong is used to indicate strong importance.
+					</strong>
 				</p>
 				<p><em>This text has added emphasis.</em></p>
 				<p>
@@ -347,20 +347,21 @@ p q r s t u v w x y z | ~ </pre>
 				<p>Superscript<sup>®</sup>.</p>
 				<p>Subscript for things like H<sub>2</sub>O.</p>
 				<p>
-					<small
-						>This small text is small for for fine print, etc.</small
-					>
+					<small>
+						This small text is small for for fine print, etc.
+					</small>
 				</p>
 				<p>
-					Abbreviation: <abbr title="HyperText Markup Language"
-						>HTML</abbr
-					>
+					Abbreviation: <abbr title="HyperText Markup Language">
+						HTML
+					</abbr>
 				</p>
 				<p>
 					<q
 						cite="https://developer.mozilla.org/en-US/docs/HTML/Element/q"
-						>This text is a short inline quotation.</q
 					>
+						This text is a short inline quotation.
+					</q>
 				</p>
 				<p><cite>This is a citation.</cite></p>
 				<p>The <dfn>dfn element</dfn> indicates a definition.</p>
@@ -370,9 +371,9 @@ p q r s t u v w x y z | ~ </pre>
 					<var>y</var>.
 				</p>
 				<p>
-					The time element: <time datetime="2013-04-06T12:32+00:00"
-						>2 weeks ago</time
-					>
+					The time element: <time datetime="2013-04-06T12:32+00:00">
+						2 weeks ago
+					</time>
 				</p>
 			</div>
 			<footer><p><a href="#top">[Top]</a></p></footer>
@@ -496,9 +497,9 @@ p q r s t u v w x y z | ~ </pre>
 		<article id="embedded__svg">
 			<header><h2>Inline SVG</h2></header>
 			<div>
-				<svg width="100px" height="100px"
-					><circle cx="100" cy="100" r="100" fill="#1fa3ec" /></svg
-				>
+				<svg width="100px" height="100px">
+					<circle cx="100" cy="100" r="100" fill="#1fa3ec" />
+				</svg>
 			</div>
 			<footer><p><a href="#top">[Top]</a></p></footer>
 		</article>
