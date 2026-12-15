@@ -10,4 +10,5 @@ node_modules
 /packages/svelte/dist
 /packages/docs/.svelte-kit
 /packages/docs/.wrangler
+/packages/docs/.cloudflare
 /packages/shark/dist
