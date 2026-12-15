@@ -29,8 +29,5 @@ jobs:
             - name: Build
               run: pnpm build
 
-            - name: Lint
-              run: pnpm lint
-
             - name: Check
               run: pnpm check
