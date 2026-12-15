@@ -56,12 +56,12 @@
 		"svelte": "^5.0.0"
 	},
 	"devDependencies": {
-		"@sveltejs/package": "^2.5.8",
-		"prettier": "^3.9.6",
-		"prettier-plugin-svelte": "^4.1.1",
-		"publint": "^0.3.23",
-		"svelte": "^5.56.9",
-		"svelte-check": "^4.7.5",
+		"@sveltejs/package": "^3.0.3",
+		"prettier": "^3.10.3",
+		"prettier-plugin-svelte": "^4.2.0",
+		"publint": "^0.3.25",
+		"svelte": "^5.61.0",
+		"svelte-check": "^4.8.0",
 		"typescript": "^6.0.3"
 	},
 	"dependencies": {
