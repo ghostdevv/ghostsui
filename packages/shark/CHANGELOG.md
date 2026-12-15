@@ -1,5 +1,13 @@
 # @ghostsui/shark
 
+## 1.0.0-beta.4
+
+### Patch Changes
+
+- chore(deps): update ([`ed2175c`](https://github.com/ghostdevv/ghostsui/commit/ed2175cfa81a9b26f1beb48b74c5083f66d6ea70))
+- Updated dependencies [[`80b1b12`](https://github.com/ghostdevv/ghostsui/commit/80b1b1272a033abe584eab5d65819ba5f67504e6), [`3339e25`](https://github.com/ghostdevv/ghostsui/commit/3339e25aa1d8301177941943e121a0604828585e), [`97d7094`](https://github.com/ghostdevv/ghostsui/commit/97d7094c6b7a65fedff61f225e2c5c666c25ecd6)]:
+    - ghostsui@2.0.0-beta.10
+
 ## 1.0.0-beta.3
 
 ### Minor Changes
