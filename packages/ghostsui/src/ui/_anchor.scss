@@ -14,7 +14,7 @@ a {
 			background-color 0.2s ease-in-out,
 			color 0.2s ease-in-out;
 
-		background-color: rgba(var(--secondary-rgb), 0.2);
+		background-color: color(from var(--secondary) srgb r g b / 0.2);
 
 		text-decoration: underline;
 

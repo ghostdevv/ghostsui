@@ -71,9 +71,6 @@ importers:
       sass:
         specifier: ^1.109.0
         version: 1.109.0
-      sass-hex-rgb:
-        specifier: ^1.0.1
-        version: 1.0.1
 
   packages/playground:
     devDependencies:
@@ -1951,9 +1948,6 @@ packages:
   sade@1.8.1:
     resolution: {integrity: sha512-xal3CZX1Xlo/k4ApwCFrHVACi9fBqJ7V+mwhBsuf/1IOKbBy098Fex+Wa/5QMubw09pSZ/u8EY8PWgevJsXp1A==}
     engines: {node: '>=6'}
-
-  sass-hex-rgb@1.0.1:
-    resolution: {integrity: sha512-yxHIGddIE+HPvS86Y2imuu/J4LZmss0K9/Dpos38gAC21ThbZLwE4PeA/2mN3ZLH3gXhHxBtjxf6Oi1GAIrMag==}
 
   sass@1.109.0:
     resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
@@ -3845,8 +3839,6 @@ snapshots:
   sade@1.8.1:
     dependencies:
       mri: 1.2.0
-
-  sass-hex-rgb@1.0.1: {}
 
   sass@1.109.0:
     dependencies:

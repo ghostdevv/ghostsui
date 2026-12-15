@@ -5,7 +5,7 @@ blockquote,
 	margin: 12px 0px;
 
 	border-left: 8px solid var(--background-tertiary);
-	background-color: rgba(var(--background-tertiary-rgb), 0.2);
+	background-color: color(from var(--background-tertiary) srgb r g b / 0.2);
 	quotes: none;
 }
 

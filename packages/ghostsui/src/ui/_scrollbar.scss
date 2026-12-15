@@ -12,6 +12,8 @@
 	border-radius: 10px;
 
 	&:hover {
-		background-color: rgba(var(--background-tertiary-rgb), 0.8);
+		background-color: color(
+			from var(--background-tertiary) srgb r g b / 0.8
+		);
 	}
 }

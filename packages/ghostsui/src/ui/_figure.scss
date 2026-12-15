@@ -12,7 +12,9 @@ figure:has(figcaption) {
 
 	figcaption {
 		padding: 8px 12px;
-		background-color: rgba(var(--background-tertiary-rgb), 0.2);
+		background-color: color(
+			from var(--background-tertiary) srgb r g b / 0.2
+		);
 		font-size: 0.9rem;
 	}
 }

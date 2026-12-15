@@ -1,4 +1,3 @@
-@use 'sass-hex-rgb/index.scss' as rgb;
 @use 'sass:color';
 @use 'sass:map';
 
@@ -30,9 +29,4 @@ $colours: (
 /* Utility function to return a colour by name */
 @function colour($colour) {
 	@return map.get($colours, $colour);
-}
-
-/* Utility function to return a colour by name as rgb values */
-@function colourRGB($colour) {
-	@return rgb.toValues(map.get($colours, $colour));
 }

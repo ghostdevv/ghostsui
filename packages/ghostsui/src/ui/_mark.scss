@@ -1,5 +1,5 @@
 mark {
-	background-color: rgba(var(--primary-rgb), 0.5);
+	background-color: color(from var(--primary) srgb r g b / 0.5);
 	color: var(--text);
 	padding: 0px 2px;
 }

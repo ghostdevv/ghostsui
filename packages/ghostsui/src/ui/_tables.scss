@@ -9,7 +9,9 @@ table {
 	}
 
 	th {
-		background-color: rgba(var(--background-tertiary-rgb), 0.5);
+		background-color: color(
+			from var(--background-tertiary) srgb r g b / 0.5
+		);
 		font-weight: bold;
 	}
 }

@@ -3,7 +3,8 @@ dialog {
 	color: var(--text);
 
 	border: 2px solid var(--background-secondary);
-	box-shadow: 0px 0px 16px rgba(var(--background-tertiary-rgb), 0.3);
+	box-shadow: 0px 0px 16px
+		color(from var(--background-tertiary) srgb r g b / 0.3);
 	border-radius: 12px;
 
 	padding: 18px;
@@ -30,7 +31,8 @@ dialog {
 :popover-open {
 	background: var(--background-primary);
 	border: 2px solid var(--background-secondary);
-	box-shadow: 0px 0px 16px rgba(var(--background-tertiary-rgb), 0.4);
+	box-shadow: 0px 0px 16px
+		color(from var(--background-tertiary) srgb r g b / 0.4);
 	border-radius: 16px;
 	color: var(--text);
 	padding: 12px;
