@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.0.0-beta.10
+
+### Major Changes
+
+- breaking: remove the `-rgb` css variables - use the css `color()` fn instead ([`80b1b12`](https://github.com/ghostdevv/ghostsui/commit/80b1b1272a033abe584eab5d65819ba5f67504e6))
+  
+  ```diff
+  - color: rgba(var(--primary-rgb), 0.5);
+  + color: color(from var(--primary) srgb r g b / 0.5);
+  ```
+
+### Patch Changes
+
+- deps: remove dependency on `include-media` ([`3339e25`](https://github.com/ghostdevv/ghostsui/commit/3339e25aa1d8301177941943e121a0604828585e))
+
+- feat: add `--font-mono` variable ([`97d7094`](https://github.com/ghostdevv/ghostsui/commit/97d7094c6b7a65fedff61f225e2c5c666c25ecd6))
+
 ## 2.0.0-beta.9
 
 ### Minor Changes

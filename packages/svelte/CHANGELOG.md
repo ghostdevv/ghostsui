@@ -1,5 +1,13 @@
 # @ghostsui/svelte
 
+## 1.0.0-beta.5
+
+### Patch Changes
+
+- chore(deps): update ([`d3c380e`](https://github.com/ghostdevv/ghostsui/commit/d3c380e3f1ac9d40fe1ce07ffc3268247c06ea0f))
+- Updated dependencies [[`80b1b12`](https://github.com/ghostdevv/ghostsui/commit/80b1b1272a033abe584eab5d65819ba5f67504e6), [`3339e25`](https://github.com/ghostdevv/ghostsui/commit/3339e25aa1d8301177941943e121a0604828585e), [`97d7094`](https://github.com/ghostdevv/ghostsui/commit/97d7094c6b7a65fedff61f225e2c5c666c25ecd6)]:
+  - ghostsui@2.0.0-beta.10
+
 ## 1.0.0-beta.4
 
 ### Minor Changes
