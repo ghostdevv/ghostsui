@@ -24,9 +24,9 @@
 	<p>I have <code>class="banner green"</code></p>
 </div>
 
-<a href="https://ghostdev.xyz"> View awesome website </a>
+<a href="https://willow.sh"> View awesome website </a>
 
-<a href="https://ghostdev.xyz" class="button"> Anchor styled as button </a>
+<a href="https://willow.sh" class="button"> Anchor styled as button </a>
 
 <a class="card" href="/"> Link Card</a>
 <a class="card blue" href="/"> Blue Link Card</a>
