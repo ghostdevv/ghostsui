@@ -1,5 +1,3 @@
-@import 'include-media/dist/include-media.scss';
-
 dialog {
 	background: var(--background-primary);
 	color: var(--text);
@@ -12,7 +10,7 @@ dialog {
 	width: min(80%, 600px);
 	max-height: 80vh;
 
-	@include media('<600px') {
+	@media (width < 600px) {
 		min-width: 90%;
 	}
 

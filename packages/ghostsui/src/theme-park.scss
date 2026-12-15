@@ -1,4 +1,12 @@
 @use './theme/colours' as t;
+@use 'sass:color';
+
+@function rgb-values($colour) {
+	$colour: t.colour($colour);
+	@return color.channel($colour, 'red', $space: rgb) + ', ' +
+		color.channel($colour, 'green', $space: rgb) + ', ' +
+		color.channel($colour, 'blue', $space: rgb);
+}
 
 :root {
 	--main-bg-color: #{t.colour('background-primary')};
@@ -14,7 +22,7 @@
 	--button-text: #{t.colour('text')};
 	--button-text-hover: #{t.colour('text')};
 
-	--accent-color: #{t.colourRGB('secondary')};
+	--accent-color: #{rgb-values('secondary')};
 	--accent-color-hover: #{t.colour('secondary-hover')};
 
 	--link-color: #{t.colour('secondary')};
@@ -33,11 +41,11 @@
 	--petio-spinner: invert(40%) sepia(21%) saturate(4807%) hue-rotate(207deg)
 		brightness(100%) contrast(89%);
 
-	--gitea-color-primary-dark-4: #{t.colourRGB('primary')};
+	--gitea-color-primary-dark-4: #{rgb-values('primary')};
 
 	--overseerr-gradient: radial-gradient(
 		circle,
-		rgba(#{t.colourRGB('background-tertiary')}, 1) 0%,
-		rgba(#{t.colourRGB('background-primary')}, 1) 60%
+		rgba(#{rgb-values('background-tertiary')}, 1) 0%,
+		rgba(#{rgb-values('background-primary')}, 1) 60%
 	);
 }
