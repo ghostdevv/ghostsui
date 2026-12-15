@@ -9,10 +9,10 @@
 		"check": "pnpm --recursive check"
 	},
 	"devDependencies": {
-		"@changesets/changelog-github": "^1.0.0",
-		"@changesets/cli": "^3.0.0",
-		"prettier": "^3.9.6",
-		"prettier-plugin-svelte": "^4.1.1"
+		"@changesets/changelog-github": "^2.0.1",
+		"@changesets/cli": "^3.2.0",
+		"prettier": "^3.10.3",
+		"prettier-plugin-svelte": "^4.2.0"
 	},
 	"packageManager": "pnpm@11.21.0",
 	"volta": {
