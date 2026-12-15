@@ -38,3 +38,8 @@
 		U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329,
 		U+1EA0-1EF9, U+20AB;
 }
+
+@mixin vars() {
+	--font-family: 'Quicksand', sans-serif;
+	--font-mono: 'Comic Mono', monospace;
+}

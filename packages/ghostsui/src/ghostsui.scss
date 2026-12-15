@@ -1,17 +1,20 @@
 /* Theme Imports */
-@use './theme/vars.scss' as t;
-
-/* Core base styles */
-@import './theme/font.scss';
-@import 'greset/greset.css';
+@use './theme/colours';
+@use './icons/icons';
+@use './theme/font';
 
 /* Apply theme */
 :root,
 ::backdrop {
 	font-size: 16px;
 	color-scheme: dark;
-	@include t.vars();
+
+	@include colours.vars();
+	@include icons.vars();
+	@include font.vars();
 }
+
+@import 'greset/greset.css';
 
 head,
 body {

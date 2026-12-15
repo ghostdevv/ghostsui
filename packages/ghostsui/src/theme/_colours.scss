@@ -30,3 +30,9 @@ $colours: (
 @function colour($colour) {
 	@return map.get($colours, $colour);
 }
+
+@mixin vars() {
+	@each $variable, $colour in $colours {
+		--#{$variable}: #{$colour};
+	}
+}
