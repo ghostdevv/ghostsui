@@ -1,3 +1,5 @@
+@use 'sass:meta';
+
 /* Theme Imports */
 @use './theme/colours';
 @use './icons/icons';
@@ -24,24 +26,24 @@ body {
 }
 
 /* UI */
-@import './ui/scrollbar';
-@import './ui/anchor';
-@import './ui/mark';
-@import './ui/hr';
-@import './ui/cards';
-@import './ui/lists';
-@import './ui/inputs';
-@import './ui/tables';
-@import './ui/buttons';
-@import './ui/banners';
-@import './ui/blockquote';
-@import './ui/dialog';
-@import './ui/code';
-@import './ui/figure';
-@import './ui/layout';
-@import './ui/text';
-@import './ui/details';
+@include meta.load-css('ui/scrollbar');
+@include meta.load-css('ui/anchor');
+@include meta.load-css('ui/mark');
+@include meta.load-css('ui/hr');
+@include meta.load-css('ui/cards');
+@include meta.load-css('ui/lists');
+@include meta.load-css('ui/inputs');
+@include meta.load-css('ui/tables');
+@include meta.load-css('ui/buttons');
+@include meta.load-css('ui/banners');
+@include meta.load-css('ui/blockquote');
+@include meta.load-css('ui/dialog');
+@include meta.load-css('ui/code');
+@include meta.load-css('ui/figure');
+@include meta.load-css('ui/layout');
+@include meta.load-css('ui/text');
+@include meta.load-css('ui/details');
 
 /* Utils */
-@import './utils/flex';
-@import './utils/screen-readers';
+@include meta.load-css('utils/flex');
+@include meta.load-css('utils/screen-readers');
