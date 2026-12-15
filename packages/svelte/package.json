@@ -5,8 +5,7 @@
 	"scripts": {
 		"build": "svelte-package --input src",
 		"dev": "pnpm build --watch",
-		"check": "svelte-check --tsconfig ./tsconfig.json",
-		"lint": "publint"
+		"check": "svelte-check --tsconfig ./tsconfig.json && publint"
 	},
 	"keywords": [
 		"svelte"

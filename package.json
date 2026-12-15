@@ -4,9 +4,8 @@
 	"scripts": {
 		"dev": "pnpm --parallel -r dev",
 		"build": "pnpm -r build",
-		"format": "prettier --write .",
-		"lint": "prettier --check . && pnpm --recursive lint",
-		"check": "pnpm --recursive check"
+		"fix": "prettier --write . && pnpm --recursive --parallel --if-present fix",
+		"check": "prettier --check . && pnpm --recursive --parallel --if-present check"
 	},
 	"devDependencies": {
 		"@changesets/changelog-github": "^2.0.1",
